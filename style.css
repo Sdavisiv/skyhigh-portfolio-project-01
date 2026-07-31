@@ -1,0 +1,169 @@
+/* ---------- Base ---------- */
+:root {
+  --bg: #12181f;
+  --bg-panel: #1a232d;
+  --text: #e6ebf0;
+  --text-dim: #9aa8b5;
+  --accent: #5fd4c0;
+  --border: #2a3742;
+  --font-display: 'Georgia', 'Times New Roman', serif;
+  --font-mono: 'SFMono-Regular', 'Menlo', 'Consolas', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-display);
+  line-height: 1.6;
+}
+
+.container {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus {
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ---------- Hero ---------- */
+.hero {
+  padding: 96px 0 56px;
+  border-bottom: 1px solid var(--border);
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--accent);
+  margin: 0 0 12px;
+  letter-spacing: 0.02em;
+}
+
+.hero h1 {
+  font-size: 2.8rem;
+  margin: 0 0 8px;
+  font-weight: 400;
+}
+
+.tagline {
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  color: var(--text-dim);
+  margin: 0;
+}
+
+/* ---------- Sections ---------- */
+main {
+  padding: 56px 24px 24px;
+}
+
+section {
+  margin-bottom: 56px;
+}
+
+h2 {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin: 0 0 20px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+
+p {
+  color: var(--text);
+  max-width: 60ch;
+}
+
+/* ---------- Skills ---------- */
+.skills-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills-list li {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  padding: 6px 14px;
+  border-radius: 4px;
+  color: var(--text);
+}
+
+/* ---------- Projects ---------- */
+.project-card {
+  background: var(--bg-panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 24px;
+}
+
+.project-card h3 {
+  margin-top: 0;
+  font-size: 1.15rem;
+  font-weight: 400;
+}
+
+/* ---------- Contact ---------- */
+.contact-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.contact-list li {
+  margin-bottom: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  color: var(--text-dim);
+}
+
+/* ---------- Footer ---------- */
+footer {
+  border-top: 1px solid var(--border);
+  padding: 24px;
+  text-align: center;
+}
+
+footer p {
+  margin: 0 auto;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--text-dim);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 480px) {
+  .hero {
+    padding: 64px 0 40px;
+  }
+
+  .hero h1 {
+    font-size: 2.1rem;
+  }
+}
